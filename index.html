@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sohail Ali - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300&family=Playfair+Display:ital,wght@0,700;0,900;1,400&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+
+    <!--Navigation -->
+    <nav class="top-nav">
+        <div class="nav-container">
+            <div class="logo">SOHAIL ALI</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero-section" id="home">
+        <div class="hero-wrapper">
+            <div class="hero-text">
+                <h1>Digital Marketer & Web Developer</h1>
+                <p class="subtitle">Creating innovative digital experiences that drive business growth through strategic marketing and cutting-edge development solutions.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn-gold">View Work</a>
+                    <a href="#contact" class="btn-outline">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="images/main.png" alt="Sohail Ali" class="hero-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <div class="section-label">Who I Am</div>
+            <h2 class="section-title">About Me</h2>
+            <p class="section-desc">A passionate digital professional combining creative marketing with technical expertise.</p>
+        </div>
+        <div class="about-content">
+            <img src="images/about.png" alt="About Me" class="about-img">
+            <div class="about-text">
+                <h3>Digital Creative Professional</h3>
+                <p>I specialize in creating comprehensive digital solutions that combine creative marketing strategies with solid technical development. My unique perspective comes from understanding both the business and technical sides of digital projects.</p>
+                <p>My journey began with a fascination for how technology and creativity can work together to solve real business problems. Since then, I've developed expertise in digital marketing, web development, and everything in between.</p>
+                <p>Whether it's building a website from scratch, launching a marketing campaign, or developing a mobile application, I bring dedication, creativity, and technical excellence to every project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+        <div class="section-heading">
+            <div class="section-label">My Expertise</div>
+            <h2 class="section-title">Skills & Tools</h2>
+            <p class="section-desc">A comprehensive toolkit of modern technologies and marketing strategies.</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card"><div class="skill-icon">HTML</div><div class="skill-name">HTML & CSS</div></div>
+            <div class="skill-card"><div class="skill-icon">JS</div><div class="skill-name">JavaScript</div></div>
+            <div class="skill-card"><div class="skill-icon">ND</div><div class="skill-name">Node.js</div></div>
+            <div class="skill-card"><div class="skill-icon">DM</div><div class="skill-name">Digital Marketing</div></div>
+            <div class="skill-card"><div class="skill-icon">SM</div><div class="skill-name">Social Media</div></div>
+            <div class="skill-card"><div class="skill-icon">UI</div><div class="skill-name">UI/UX Design</div></div>
+           
+        </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section" id="education">
+        <div class="section-heading">
+            <div class="section-label">Academic Journey</div>
+            <h2 class="section-title">Education</h2>
+            <p class="section-desc">My academic foundation and continuous learning path.</p>
+        </div>
+        <div class="education-grid">
+            <div class="edu-card">
+                <img src="images/uni.jpg" alt="University" class="edu-img">
+                <div class="edu-info">
+                    <h3>BSc (Hons) Creative Computing</h3>
+                    <h4>BATH SPA UNIVERSITY </h4>
+                    <div class="duration">2023 - until now</div>
+                    <p>A comprehensive three-year British degree program combining creative thinking with technical computing skills. Covering web development, digital media, programming, UX design, and innovative technology applications.</p>
+                </div>
+            </div>
+            <div class="edu-card">
+                <img src="images/flag.png" alt="school" class="edu-img">
+                <div class="edu-info">
+                    <h3>High School</h3>
+                    <h4>started in UAE </h4>
+                <p>I completed my O Levels at Our Own English High School Fujairah with strong grades, then pursued my AS Level, which helped build a strong academic foundation, and I am currently continuing my studies at university.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section" id="projects">
+        <div class="section-heading">
+            <div class="section-label">My Work</div>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-desc">A showcase of my recent work and accomplishments.</p>
+        </div>
+
+        <div class="projects-grid">
+
+            <!-- EatFine -->
+            <div class="project-card card-eatfine" onclick="openModal('eatfine')">
+                <div class="project-thumb">
+                    <img src="images/eatfine.png" alt="EatFine" class="thumb-img" onerror="this.style.display='none'">
+                    <span class="project-num">01</span>
+                    <span class="project-live-badge badge-live">Live</span>
+                    <div class="thumb-bg">
+                        <div class="thumb-deco"></div>
+                        <span class="project-badge">EF</span>
+                    </div>
+                    <div class="project-arrow">↗</div>
+                </div>
+                <div class="project-divider"></div>
+                <div class="project-content">
+                    <h3>EatFine Restaurant</h3>
+                    <p>A modern restaurant website with elegant design, interactive menu, and seamless user experience.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Zabco -->
+            <div class="project-card card-zabco" onclick="openModal('zabco')">
+                <div class="project-thumb">
+                    
+                    <img src="images/image.png" alt="Zabco" class="thumb-img" onerror="this.style.display='none'">
+                    <span class="project-num">02</span>
+                    <span class="project-live-badge badge-live">Live</span>
+                    <div class="thumb-bg">
+                        <div class="thumb-deco"></div>
+                        <span class="project-badge">ZB</span>
+                    </div>
+                    <div class="project-arrow">↗</div>
+                </div>
+                <div class="project-divider"></div>
+                <div class="project-content">
+                    <h3>Zabco UAE Corporate</h3>
+                    <p>Professional corporate website with team collaboration, featuring frontend and backend development.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Frontend</span>
+                        <span class="tech-tag">Backend</span>
+                        <span class="tech-tag">Teamwork</span>
+                    </div>
+                </div>
+            </div>
+
+            <!--Travel App -->
+            <div class="project-card card-travel" onclick="openModal('travelapp')">
+                <div class="project-thumb">
+                    
+                    <img src="images/App Logo.jpg" alt="Travel App" class="thumb-img" onerror="this.style.display='none'">
+                    <span class="project-num">03</span>
+                    <span class="project-live-badge badge-demo">Demo</span>
+                    <div class="thumb-bg">
+                        <div class="thumb-deco"></div>
+                        <span class="project-badge">TA</span>
+                    </div>
+                    <div class="project-arrow">↗</div>
+                </div>
+                <div class="project-divider"></div>
+                <div class="project-content">
+                    <h3>Travel Mobile App</h3>
+                    <p>Comprehensive travel app with planning tools, booking integration, and intuitive interface.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">Mobile Dev</span>
+                        <span class="tech-tag">UI/UX</span>
+                    </div>
+                </div>
+            </div>
+
+            <!--Game Development -->
+            <div class="project-card card-portfolio" onclick="openModal('game')">
+                <div class="project-thumb">
+                    
+                    <img src="images/game.png" alt="Game" class="thumb-img" onerror="this.style.display='none'">
+                    <span class="project-num">04</span>
+                    <span class="project-live-badge badge-live" style="background:rgba(80,200,120,0.15);border-color:rgba(80,200,120,0.4);color:#50c878;">Video</span>
+                    <div class="thumb-bg">
+                        <div class="thumb-deco"></div>
+                        <span class="project-badge">GD</span>
+                    </div>
+                    <div class="project-arrow" style="color:#50c878;background:rgba(80,200,120,0.15);border-color:rgba(80,200,120,0.4);">↗</div>
+                </div>
+                <div class="project-divider"></div>
+                <div class="project-content">
+                    <h3>Game Development</h3>
+                    <p>A game design for kids having a storyline.</p>
+                    <div class="tech-tags">
+                        <span class="tech-tag">ANDRIOD STUDIO</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+        <div class="section-heading">
+            <div class="section-label">My Journey</div>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-desc">Professional experience and achievements in the digital world.</p>
+        </div>
+        <div class="experience-grid">
+            <div class="exp-card">
+                <img src="images/hadaf.png"alt="Al Hadaf" class="exp-img">
+                <div class="exp-info">
+                    <h3>Digital Marketer - Al Hadaf</h3>
+                    <div class="period">6 Months</div>
+                    <p>Led digital marketing initiatives including ad creation, social media management, and building the company's digital presence across multiple platforms.</p>
+                    <ul>
+                        <li>Created compelling ad campaigns for social media</li>
+                        <li>Managed and grew company's digital presence</li>
+                        <li>Developed content strategy and brand positioning</li>
+                        <li>Analyzed campaign metrics for optimization</li>
+                        <li>Collaborated with teams on marketing initiatives</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="contact-wrapper">
+            <h2>Let's Work Together</h2>
+            <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision. Whether you need a stunning website, a strategic marketing campaign, or a complete digital solution, let's connect and make it happen.</p>
+            <div class="contact-buttons">
+                <a href="mailto:sohailkha589@gmail.com" class="contact-btn">Email Me</a>
+                <a href="www.linkedin.com/in/sohail-khan-24ab07338" target="_blank" class="contact-btn">LinkedIn</a>
+                <a href="https://github.com/sohailx-12" target="_blank" class="contact-btn">GitHub</a>
+                <a href="tel:+971 56 854 7858" class="contact-btn">Call Me</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Sohail Ali. All Rights Reserved.</p>
+    </footer>
+
+    <script src="index.js"></script>
+    </script>
+</body>
+</html>
